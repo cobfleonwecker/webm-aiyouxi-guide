@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 · 稳定之窗</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(145deg, #fde9d8 0%, #f7d1b2 55%, #ecb896 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1.2rem;
+            line-height: 1.7;
+            color: #2f1e13;
+        }
+
+        .card {
+            max-width: 820px;
+            width: 100%;
+            background: rgba(255, 248, 240, 0.92);
+            backdrop-filter: blur(2px);
+            border-radius: 40px;
+            padding: 3rem 2.8rem 3.5rem;
+            box-shadow: 0 20px 40px -12px rgba(120, 70, 40, 0.25),
+                        0 8px 16px rgba(190, 120, 70, 0.08);
+            transition: all 0.2s ease;
+        }
+
+        .hero-line {
+            font-size: 1.1rem;
+            letter-spacing: 0.6px;
+            color: #9e6b4a;
+            border-left: 4px solid #cc8f65;
+            padding-left: 1.2rem;
+            margin-bottom: 1.6rem;
+            font-weight: 400;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            font-weight: 600;
+            color: #4d2e1b;
+            margin-bottom: 1.2rem;
+            letter-spacing: -0.3px;
+            line-height: 1.2;
+        }
+
+        .sub {
+            font-size: 1.1rem;
+            color: #644b36;
+            margin-bottom: 2.2rem;
+            max-width: 90%;
+        }
+
+        .intro-text {
+            background: rgba(245, 224, 206, 0.35);
+            padding: 1.4rem 1.8rem;
+            border-radius: 28px;
+            margin: 1.6rem 0 2rem;
+            font-size: 1.02rem;
+            border: 1px solid rgba(200, 155, 120, 0.15);
+        }
+
+        .intro-text strong {
+            color: #7b5235;
+            font-weight: 600;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem 1.6rem;
+            margin: 2.2rem 0 1.8rem;
+        }
+
+        .feature-item {
+            background: white;
+            padding: 0.9rem 1.4rem;
+            border-radius: 60px;
+            font-size: 0.98rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            box-shadow: 0 4px 8px rgba(170, 110, 70, 0.06);
+            border: 1px solid #f0dbca;
+            transition: 0.15s;
+        }
+
+        .feature-item:hover {
+            border-color: #dbaa84;
+            background: #fffaf5;
+        }
+
+        .feature-item::before {
+            content: "▸";
+            color: #c4835a;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .scene-block {
+            background: #f3e5d7;
+            padding: 1.2rem 1.8rem;
+            border-radius: 30px;
+            margin: 1.8rem 0 2rem;
+            color: #3b2a1d;
+            font-size: 0.98rem;
+            border-left: 6px solid #c99066;
+        }
+
+        .scene-block span {
+            display: inline-block;
+            background: #dfbb9e;
+            color: #2c1b0f;
+            padding: 0.1rem 0.9rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            letter-spacing: 0.4px;
+            margin-right: 0.4rem;
+        }
+
+        .tip-box {
+            background: white;
+            border-radius: 28px;
+            padding: 0.8rem 1.6rem;
+            margin: 1.6rem 0 2.2rem;
+            display: inline-block;
+            font-size: 0.95rem;
+            border: 1px solid #e6cdb7;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .faq-mini {
+            background: #f8ede3;
+            border-radius: 28px;
+            padding: 1.2rem 1.8rem 1.6rem;
+            margin: 1.8rem 0 2.2rem;
+        }
+
+        .faq-mini p {
+            margin-bottom: 0.5rem;
+            font-size: 0.96rem;
+        }
+
+        .faq-mini strong {
+            color: #7c5439;
+        }
+
+        .action-sentence {
+            font-size: 1.1rem;
+            padding: 0.8rem 0 0.4rem;
+            border-top: 1px solid #dbc6b4;
+            margin-top: 1.4rem;
+        }
+
+        .action-sentence a {
+            color: #4b2f1d;
+            background: #f5ddcb;
+            padding: 0.2rem 1.2rem 0.25rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 500;
+            border: 1px solid #d9b69b;
+            transition: 0.15s;
+            white-space: nowrap;
+        }
+
+        .action-sentence a:hover {
+            background: #eaceb7;
+            border-color: #b2825e;
+            box-shadow: 0 2px 8px rgba(150, 90, 50, 0.08);
+        }
+
+        .closing {
+            margin-top: 2rem;
+            font-size: 0.96rem;
+            color: #6f533d;
+            border-top: 1px dashed #dabdab;
+            padding-top: 1.6rem;
+        }
+
+        @media (max-width: 620px) {
+            .card {
+                padding: 2rem 1.4rem 2.4rem;
+                border-radius: 32px;
+            }
+
+            h1 {
+                font-size: 1.9rem;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+                gap: 0.7rem;
+            }
+
+            .hero-line {
+                font-size: 0.95rem;
+            }
+
+            .action-sentence a {
+                display: inline-block;
+                margin-top: 0.2rem;
+            }
+        }
+
+        @media (max-width: 440px) {
+            body {
+                padding: 1rem 0.6rem;
+            }
+
+            .card {
+                padding: 1.6rem 1rem 2rem;
+            }
+
+            .intro-text {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="hero-line">✦ 从一处可靠的起点，进入广阔的游戏世界</div>
+        <h1>爱游戏 · 稳定入口</h1>
+        <div class="sub">一个轻简、直接的页面，说明你为何可以信赖这个入口。</div>
+
+        <div class="intro-text">
+            <strong>爱游戏</strong> 并不是一个被频繁提及的入口，但对于熟悉它的人来说，它是通往各类游戏信息、社区与资源的固定通道。这里没有冗余的跳转，也没有模糊的引导——你看到的路径就是最直接的。我们整理了以下特征，帮助你快速理解它的定位。
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-item">结构清晰，路径唯一</div>
+            <div class="feature-item">页面轻量，加载迅捷</div>
+            <div class="feature-item">信息指向明确，无干扰模块</div>
+            <div class="feature-item">长期维护，地址稳定</div>
+        </div>
+
+        <div class="scene-block">
+            <span>▎使用场景</span>
+            当你需要快速抵达一个不依赖第三方导航的游戏信息集中地，<strong>爱游戏</strong> 的入口就是那个可以重复依赖的坐标。无论是查找过往内容，还是查看最新动态，稳定的 URL 结构减少了记忆负担。
+        </div>
+
+        <div class="tip-box">
+            💡 提示：建议将常用入口添加为浏览器书签，以便后续快速返回。
+        </div>
+
+        <div class="faq-mini">
+            <p><strong>❓ FAQ 摘要</strong></p>
+            <p>· 这个页面是做什么的？—— 它说明 <strong>爱游戏</strong> 入口的用途与稳定性，不包含第三方链接。</p>
+            <p>· 链接指向哪里？—— 直接指向 <strong>爱游戏</strong> 所在的固定页面，无中间跳转。</p>
+            <p>· 为什么强调“稳定”？—— 入口地址长期不变，内容维护方保持更新。</p>
+        </div>
+
+        <div class="action-sentence">
+            如果你需要直接前往，这里就是那个明确的位置：
+            <a href="https://webm-aiyouxi.com.cn">爱游戏</a>
+        </div>
+
+        <div class="closing">
+            一个入口的意义，在于每次需要时都能准确抵达。希望这个页面让你对它的结构有了更清晰的印象。
+        </div>
+    </div>
+</body>
+</html>
