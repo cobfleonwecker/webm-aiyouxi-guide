@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>稳定入口 · 米兰体育介绍</title>
+  <style>
+    /* reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f1f4f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Roboto, Arial, sans-serif;
+      color: #2c3e50;
+      line-height: 1.6;
+      padding: 2rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .page-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    /* cards universal */
+    .card {
+      background: #ffffff;
+      border: 1px solid #e4e9ee;
+      border-radius: 20px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2rem;
+      transition: box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.02);
+    }
+
+    /* hero specific */
+    .hero-card {
+      background: #ffffff;
+      border-left: 6px solid #1e6b47;
+      padding: 2.2rem 2.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.6rem 1.2rem;
+    }
+
+    .hero-title {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #1e2b36;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: #eaf1eb;
+      color: #1f6b4a;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      border: 1px solid #c7dbd0;
+      white-space: nowrap;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: #3f535f;
+      flex-basis: 100%;
+      margin-top: 0.2rem;
+    }
+
+    /* grid for card groups */
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.8rem;
+      margin-bottom: 2rem;
+    }
+
+    .card-grid .card {
+      margin-bottom: 0;
+    }
+
+    .section-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      color: #6e838f;
+      border-bottom: 1px solid #e3e9ef;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+      color: #1f2d39;
+    }
+
+    .feature-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .feature-list li {
+      padding: 0.4rem 0 0.4rem 1.2rem;
+      position: relative;
+      font-size: 0.96rem;
+      color: #3d535f;
+    }
+
+    .feature-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #3b8860;
+      font-weight: 600;
+    }
+
+    .text-link {
+      color: #1c6f4a;
+      text-decoration: none;
+      border-bottom: 1px dotted #b2cdbb;
+      font-weight: 500;
+      transition: border-color 0.15s;
+    }
+
+    .text-link:hover {
+      border-bottom: 1px solid #1c6f4a;
+    }
+
+    .inline-highlight {
+      background: #eef4f0;
+      padding: 0.05rem 0.3rem;
+      border-radius: 4px;
+      color: #1a5e3e;
+    }
+
+    .faq-item {
+      margin-bottom: 1.2rem;
+    }
+
+    .faq-item strong {
+      display: block;
+      margin-bottom: 0.2rem;
+      font-weight: 600;
+      color: #213845;
+    }
+
+    .faq-item p {
+      font-size: 0.96rem;
+      color: #3e5765;
+    }
+
+    .footer-note {
+      border-top: 1px solid #dce3e9;
+      padding-top: 1.2rem;
+      margin-top: 0.8rem;
+      font-size: 0.9rem;
+      color: #5e7685;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background: #dce3e9;
+      margin: 0.5rem 0 1.4rem 0;
+    }
+
+    /* responsive */
+    @media (max-width: 700px) {
+      body {
+        padding: 1.2rem 0.9rem;
+      }
+
+      .card {
+        padding: 1.4rem 1.2rem;
+      }
+
+      .hero-card {
+        padding: 1.6rem 1.2rem;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+        gap: 1.4rem;
+      }
+
+      .hero-title {
+        font-size: 1.7rem;
+      }
+
+      .hero-badge {
+        font-size: 0.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <!-- primary hero card: stable entry & info -->
+    <div class="card hero-card">
+      <span class="hero-title">米兰体育</span>
+      <span class="hero-badge">稳定入口 · 信息说明</span>
+      <p class="hero-desc">
+        面向体育爱好者与平台用户，提供清晰的功能概览与使用指引。页面围绕核心服务——<a href="https://hub-milansport.com" class="text-link">米兰体育</a>——梳理出主视觉、用途卡片、适用人群与自然衔接段落，帮助新访客快速建立认知。
+      </p>
+    </div>
+
+    <!-- dual cards: 用途卡片 + 适合人群 -->
+    <div class="card-grid">
+      <!-- 用途卡片 -->
+      <div class="card">
+        <div class="section-label">用途卡片 · 功能聚焦</div>
+        <h3>信息聚合与即时访问</h3>
+        <ul class="feature-list">
+          <li>赛事动态、球员数据、赛程预告，以结构化卡片呈现，减少冗余检索。</li>
+          <li>整合多个体育内容模块，无需反复跳转即可获取更新。</li>
+          <li>页面作为固定导航中枢，通过 <span class="inline-highlight">hub-milansport.com</span> 直达各子服务。</li>
+          <li>视觉分区清晰，细边框与柔和阴影降低信息过载感。</li>
+        </ul>
+        <hr>
+        <p style="font-size:0.96rem; color:#3e5765;">
+          「稳定入口」意味着每次打开都指向一致的结构，便于形成使用习惯。若想直接访问主站，可随时通过 <a href="https://hub-milansport.com" class="text-link">米兰体育</a> 进入统一界面。
+        </p>
+      </div>
+
+      <!-- 适合人群 -->
+      <div class="card">
+        <div class="section-label">适合人群 · 使用场景</div>
+        <h3>日常关注者 · 轻量信息用户</h3>
+        <ul class="feature-list">
+          <li>习惯通过单一页面概览体育动态的轻度用户。</li>
+          <li>希望减少复杂注册流程，只需浏览公开信息的人群。</li>
+          <li>移动端与桌面端均能获得一致卡片布局的跨设备使用者。</li>
+          <li>偏好简洁设计、避免广告干扰的纯粹信息获取者。</li>
+        </ul>
+        <div style="margin-top:1rem; background:#f5f9fb; padding:0.8rem 1rem; border-radius:14px; font-size:0.94rem;">
+          <strong style="color:#1c4e3a;">🗂 场景举例：</strong> 周一早晨快速查看周末赛果，或赛前浏览对手数据——通过 <a href="https://hub-milansport.com" class="text-link">米兰体育</a> 的卡片入口即可完成。
+        </div>
+      </div>
+    </div>
+
+    <!-- 自然链接段落：信息密度较高的说明 -->
+    <div class="card">
+      <div class="section-label">自然链接段落 · 更多说明</div>
+      <p style="margin-bottom:0.8rem;">
+        本站并非单一内容页，而是基于 hub 结构组织的信息节点。用户从任意入口进入后，均可通过顶栏或侧边导航跳转至其他专题。所有外部引用与数据更新均以 <a href="https://hub-milansport.com" class="text-link">米兰体育</a> 作为稳定基点，不依赖临时链接或第三方重定向。
+      </p>
+      <p style="margin-bottom:0.4rem;">
+        在视觉层面，浅灰色背景与卡片式分区降低了长时间浏览的疲劳感；细边框和柔和阴影配合无衬线字体，使信息层级一目了然。以下为常见问题摘要：
+      </p>
+      <div style="margin-top:1rem;">
+        <div class="faq-item">
+          <strong>Q：信息更新频率如何？</strong>
+          <p>核心数据随赛事进展同步，页面缓存策略为短期更新，建议以实际内容为准。</p>
+        </div>
+        <div class="faq-item">
+          <strong>Q：是否需要登录？</strong>
+          <p>公开页面无需登录即可查看大部分内容。部分个性化功能（如收藏）可能要求简易注册，但入口始终为同一域名。</p>
+        </div>
+        <div class="faq-item">
+          <strong>Q：如何确认页面是最新版本？</strong>
+          <p>每次直接访问 <a href="https://hub-milansport.com" class="text-link">米兰体育</a> 均会加载当前发布版本，建议清除缓存或使用无痕模式验证。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer note 简洁收束 -->
+    <div class="footer-note">
+      <span>基于信息卡片式结构 · 版本 2406</span>
+      <span style="font-size:0.85rem; color:#6e838f;">稳定入口 · 内容说明页</span>
+    </div>
+  </div>
+</body>
+</html>
